@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KV Mini Links ✂️🔥</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>KV Mini Links ✂️🔥</h1>
+    <p class="subtitle">Shorten your long-ass links 😭👇</p>
+
+    <input type="url" id="longUrl" placeholder="Paste your link here 🔗">
+    <input type="text" id="customCode" placeholder="Custom code? (optional 😎)">
+
+    <button id="shortenBtn">Shorten Link 🚀</button>
+
+    <div id="result" class="hidden">
+        <p class="result-label">Here you go 😌👇</p>
+        <a id="shortLink" target="_blank"></a>
+        <button id="copyBtn">Copy 📋</button>
+    </div>
+
+    <!-- Contact Buttons -->
+    <div class="contact-area">
+        <a href="mailto:ifeanyichukwu.collins.chibueze@example.com" class="contact-btn">
+            Email Collins 📧
+        </a>
+
+        <a href="tel:08089368681" class="contact-btn">
+            Call Collins 📞
+        </a>
+    </div>
+
+    <!-- Credits -->
+    <p class="credits">
+        Built by <span>Ifeanyichukwu Collins</span> — the guy making all this look easy 😮‍💨🔥
+    </p>
+
+</div>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>
